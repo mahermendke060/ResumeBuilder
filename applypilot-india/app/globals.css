@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ApplyPilot India — design tokens.
+   Colors are HSL triples (no `hsl()` wrapper) so Tailwind's
+   `hsl(var(--foo) / <alpha-value>)` opacity modifiers work. */
+
+@layer base {
+  :root {
+    --background:            0 0% 100%;
+    --foreground:            222 47% 11%;
+
+    --card:                  0 0% 100%;
+    --card-foreground:       222 47% 11%;
+
+    --popover:               0 0% 100%;
+    --popover-foreground:    222 47% 11%;
+
+    /* India-friendly indigo as the primary action color. */
+    --primary:               239 84% 60%;
+    --primary-foreground:    0 0% 100%;
+
+    --secondary:             210 40% 96%;
+    --secondary-foreground:  222 47% 11%;
+
+    --muted:                 210 40% 96%;
+    --muted-foreground:      215 16% 47%;
+
+    --accent:                210 40% 96%;
+    --accent-foreground:     222 47% 11%;
+
+    --destructive:           0 84% 60%;
+    --destructive-foreground:0 0% 100%;
+
+    --success:               142 71% 38%;
+    --success-foreground:    0 0% 100%;
+
+    --warning:               38 92% 50%;
+    --warning-foreground:    0 0% 100%;
+
+    --border:                214 32% 91%;
+    --input:                 214 32% 91%;
+    --ring:                  239 84% 60%;
+
+    --radius:                0.625rem;
+  }
+
+  .dark {
+    --background:            222 47% 6%;
+    --foreground:            210 40% 98%;
+
+    --card:                  222 47% 8%;
+    --card-foreground:       210 40% 98%;
+
+    --popover:               222 47% 8%;
+    --popover-foreground:    210 40% 98%;
+
+    --primary:               239 84% 67%;
+    --primary-foreground:    222 47% 11%;
+
+    --secondary:             217 33% 17%;
+    --secondary-foreground:  210 40% 98%;
+
+    --muted:                 217 33% 17%;
+    --muted-foreground:      215 20% 65%;
+
+    --accent:                217 33% 17%;
+    --accent-foreground:     210 40% 98%;
+
+    --destructive:           0 73% 50%;
+    --destructive-foreground:210 40% 98%;
+
+    --success:               142 64% 45%;
+    --success-foreground:    0 0% 100%;
+
+    --warning:               38 92% 50%;
+    --warning-foreground:    222 47% 11%;
+
+    --border:                217 33% 17%;
+    --input:                 217 33% 17%;
+    --ring:                  239 84% 67%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+/* Print-friendly defaults for resume / cover letter previews.
+   Keeps ATS exports clean when users print to PDF from the browser. */
+@media print {
+  body { background: #fff; color: #000; }
+  .no-print { display: none !important; }
+  .print-page-break { page-break-after: always; }
+}

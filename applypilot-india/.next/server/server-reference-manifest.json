@@ -1,0 +1,151 @@
+{
+  "node": {
+    "000a4924e5d8fb953b40159976a1ea75025a5ecfa2": {
+      "workers": {
+        "app/(dashboard)/dashboard/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cdashboard%5C%5Cpage.tsx%22%2C%5B%5B%2200c2f2d127d54a981b6daf86c0bda3993cd719062c%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": true
+        },
+        "app/(dashboard)/resume/[id]/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cresume%5C%5C%5Bid%5D%5C%5Cpage.tsx%22%2C%5B%5B%22407761a73f65cf10d8f0e3c1bc67e42cb0a9df40e8%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": true
+        },
+        "app/(dashboard)/resume/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/(dashboard)/jobs/new/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/(dashboard)/applications/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Capplications%5C%5Cpage.tsx%22%2C%5B%5B%224060010945aaadcbe5d0e94c9c46843751fa1f03f9%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%2C%5B%2240bf847727887a77dfb911865b46cdf65803e50844%22%2C%22%24%24RSC_SERVER_ACTION_2%22%5D%2C%5B%2240ee8ee9b2634436e39383e927cc12ee2cf5e3ce6b%22%2C%22%24%24RSC_SERVER_ACTION_1%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/(dashboard)/settings/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Csettings%5C%5Cpage.tsx%22%2C%5B%5B%22406f39d735971ce1981d1bb536ec45b2abe5ba2345%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/(dashboard)/match/[jobId]/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cmatch%5C%5C%5BjobId%5D%5C%5Cpage.tsx%22%2C%5B%5B%2240660afd169b9e2edcd4b0c0ca3b3729b14f3933f3%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": true
+        },
+        "app/(dashboard)/auto-tailor/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(dashboard)/dashboard/page": "rsc",
+        "app/(dashboard)/resume/[id]/page": "rsc",
+        "app/(dashboard)/resume/page": "rsc",
+        "app/(dashboard)/jobs/new/page": "rsc",
+        "app/(dashboard)/applications/page": "rsc",
+        "app/(dashboard)/settings/page": "rsc",
+        "app/(dashboard)/match/[jobId]/page": "rsc",
+        "app/(dashboard)/auto-tailor/page": "rsc"
+      }
+    },
+    "00c2f2d127d54a981b6daf86c0bda3993cd719062c": {
+      "workers": {
+        "app/(dashboard)/dashboard/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cdashboard%5C%5Cpage.tsx%22%2C%5B%5B%2200c2f2d127d54a981b6daf86c0bda3993cd719062c%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": true
+        }
+      },
+      "layer": {
+        "app/(dashboard)/dashboard/page": "rsc"
+      }
+    },
+    "407761a73f65cf10d8f0e3c1bc67e42cb0a9df40e8": {
+      "workers": {
+        "app/(dashboard)/resume/[id]/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cresume%5C%5C%5Bid%5D%5C%5Cpage.tsx%22%2C%5B%5B%22407761a73f65cf10d8f0e3c1bc67e42cb0a9df40e8%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": true
+        }
+      },
+      "layer": {
+        "app/(dashboard)/resume/[id]/page": "rsc"
+      }
+    },
+    "4027525462f3b7feaf49aaba64256e460d03268c44": {
+      "workers": {
+        "app/(dashboard)/resume/[id]/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cresume%5C%5C%5Bid%5D%5C%5Cactions.ts%22%2C%5B%5B%224027525462f3b7feaf49aaba64256e460d03268c44%22%2C%22reparseProfileAction%22%5D%2C%5B%22707ca251199ec049775fbf58e1a7ed596bfb829874%22%2C%22saveProfileAction%22%5D%5D%5D%5D&__client_imported__=true!",
+          "async": true
+        }
+      },
+      "layer": {
+        "app/(dashboard)/resume/[id]/page": "action-browser"
+      }
+    },
+    "707ca251199ec049775fbf58e1a7ed596bfb829874": {
+      "workers": {
+        "app/(dashboard)/resume/[id]/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cresume%5C%5C%5Bid%5D%5C%5Cactions.ts%22%2C%5B%5B%224027525462f3b7feaf49aaba64256e460d03268c44%22%2C%22reparseProfileAction%22%5D%2C%5B%22707ca251199ec049775fbf58e1a7ed596bfb829874%22%2C%22saveProfileAction%22%5D%5D%5D%5D&__client_imported__=true!",
+          "async": true
+        }
+      },
+      "layer": {
+        "app/(dashboard)/resume/[id]/page": "action-browser"
+      }
+    },
+    "4060010945aaadcbe5d0e94c9c46843751fa1f03f9": {
+      "workers": {
+        "app/(dashboard)/applications/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Capplications%5C%5Cpage.tsx%22%2C%5B%5B%224060010945aaadcbe5d0e94c9c46843751fa1f03f9%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%2C%5B%2240bf847727887a77dfb911865b46cdf65803e50844%22%2C%22%24%24RSC_SERVER_ACTION_2%22%5D%2C%5B%2240ee8ee9b2634436e39383e927cc12ee2cf5e3ce6b%22%2C%22%24%24RSC_SERVER_ACTION_1%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(dashboard)/applications/page": "rsc"
+      }
+    },
+    "40bf847727887a77dfb911865b46cdf65803e50844": {
+      "workers": {
+        "app/(dashboard)/applications/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Capplications%5C%5Cpage.tsx%22%2C%5B%5B%224060010945aaadcbe5d0e94c9c46843751fa1f03f9%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%2C%5B%2240bf847727887a77dfb911865b46cdf65803e50844%22%2C%22%24%24RSC_SERVER_ACTION_2%22%5D%2C%5B%2240ee8ee9b2634436e39383e927cc12ee2cf5e3ce6b%22%2C%22%24%24RSC_SERVER_ACTION_1%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(dashboard)/applications/page": "rsc"
+      }
+    },
+    "40ee8ee9b2634436e39383e927cc12ee2cf5e3ce6b": {
+      "workers": {
+        "app/(dashboard)/applications/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Capplications%5C%5Cpage.tsx%22%2C%5B%5B%224060010945aaadcbe5d0e94c9c46843751fa1f03f9%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%2C%5B%2240bf847727887a77dfb911865b46cdf65803e50844%22%2C%22%24%24RSC_SERVER_ACTION_2%22%5D%2C%5B%2240ee8ee9b2634436e39383e927cc12ee2cf5e3ce6b%22%2C%22%24%24RSC_SERVER_ACTION_1%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(dashboard)/applications/page": "rsc"
+      }
+    },
+    "406f39d735971ce1981d1bb536ec45b2abe5ba2345": {
+      "workers": {
+        "app/(dashboard)/settings/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Csettings%5C%5Cpage.tsx%22%2C%5B%5B%22406f39d735971ce1981d1bb536ec45b2abe5ba2345%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(dashboard)/settings/page": "rsc"
+      }
+    },
+    "40660afd169b9e2edcd4b0c0ca3b3729b14f3933f3": {
+      "workers": {
+        "app/(dashboard)/match/[jobId]/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Clayout.tsx%22%2C%5B%5B%22000a4924e5d8fb953b40159976a1ea75025a5ecfa2%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Cadmin%5C%5CDownloads%5C%5CResumeBuilder%5C%5Capplypilot-india%5C%5Capp%5C%5C(dashboard)%5C%5Cmatch%5C%5C%5BjobId%5D%5C%5Cpage.tsx%22%2C%5B%5B%2240660afd169b9e2edcd4b0c0ca3b3729b14f3933f3%22%2C%22%24%24RSC_SERVER_ACTION_0%22%5D%5D%5D%5D&__client_imported__=!",
+          "async": true
+        }
+      },
+      "layer": {
+        "app/(dashboard)/match/[jobId]/page": "rsc"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "gXWPLiNC4cx5jHGQ0muiGqlVr0ni7yxi7dsyIV5z7sI="
+}
